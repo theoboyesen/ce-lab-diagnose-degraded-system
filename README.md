@@ -33,3 +33,6 @@ By combining these approaches, the root cause of the incident was identified.
 - `analysis/use-method-analysis.md` — USE method investigation
 - `proposals/immediate-fix.md` — Short-term mitigation
 - `proposals/long-term-fix.md` — Long-term solution
+
+
+# Submission
